@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌸 文章 — 小小博客</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-title">🌸 小小博客</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">📝 文章</a></li>
+          <li><a href="about.html">💜 关于</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <a href="index.html" class="back-link">← 返回文章列表</a>
+
+      <article>
+        <header class="post-header">
+          <h1 id="post-title"></h1>
+          <div class="post-meta">
+            <time id="post-date"></time>
+            <span id="post-tags"></span>
+          </div>
+        </header>
+
+        <div id="post-content" class="post-content"></div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>🌸 小小博客 &copy; 2026 💕 用 💖 制作</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="js/post.js"></script>
+</body>
+</html>

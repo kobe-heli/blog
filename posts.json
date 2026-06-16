@@ -1,0 +1,36 @@
+﻿{
+  "posts": [
+    {
+      "id": "hello-world",
+      "title": "Hello World",
+      "date": "2026-06-17",
+      "tags": ["life", "tech"],
+      "summary": "我的第一篇博客文章 ✨ 聊聊为什么开始写博客 ~",
+      "content": "## ✨ 你好，世界！\n\n终于，我开始了这个博客 🌸\n\n## 🌟 为什么写博客\n\n记录思考，分享知识。写作是最好的学习方式之一——当你试图把一件事情讲清楚时，你才真正理解它。\n\n```javascript\nconsole.log('Hello, World! 🌸');\n```\n\n希望这个博客能成为一扇窗，让我和世界更好地连接 💕"
+    },
+    {
+      "id": "learning-javascript",
+      "title": "JavaScript 学习笔记",
+      "date": "2026-06-15",
+      "tags": ["tech", "javascript"],
+      "summary": "记录最近学习 JavaScript 的一些心得和常见误区 💻",
+      "content": "## 💻 JavaScript 学习笔记\n\n最近在学习 JavaScript，记录一些要点 ✨\n\n### 📦 闭包\n\n闭包是 JavaScript 中一个重要的概念。简单来说，闭包让函数可以访问其外部作用域的变量，即使外部函数已经执行完毕。\n\n```javascript\nfunction createCounter() {\n  let count = 0;\n  return function() {\n    return ++count;\n  };\n}\n\nconst counter = createCounter();\nconsole.log(counter()); // 1\nconsole.log(counter()); // 2\n```\n\n### 🤝 Promise\n\nPromise 用于处理异步操作，让回调地狱成为过去。\n\n```javascript\nconst promise = new Promise((resolve, reject) => {\n  setTimeout(() => resolve('done'), 1000);\n});\n\npromise.then(console.log);\n```"
+    },
+    {
+      "id": "css-grid-layout",
+      "title": "CSS Grid 布局完全指南",
+      "date": "2026-06-10",
+      "tags": ["tech", "css"],
+      "summary": "深入浅出 CSS Grid 布局，包含常见布局模式的代码示例 📐",
+      "content": "## 📐 CSS Grid 布局\n\nCSS Grid 是一个强大的二维布局系统，可以同时处理行和列 ✨\n\n### 🎯 基本用法\n\n```css\n.container {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 20px;\n}\n```\n\n### 🏗️ 常见布局\n\nGrid 可以轻松实现各种常见布局，比如 Holy Grail 布局、卡片网格等。\n\n```css\n.page {\n  display: grid;\n  grid-template-areas:\n    'header header header'\n    'nav    main   aside'\n    'footer footer footer';\n  grid-template-columns: 200px 1fr 200px;\n  grid-template-rows: auto 1fr auto;\n  min-height: 100vh;\n}\n```\n\nGrid 和 Flexbox 并不冲突——Flexbox 适合一维布局，Grid 适合二维布局 🌟"
+    },
+    {
+      "id": "reading-list",
+      "title": "2026 上半年阅读清单",
+      "date": "2026-06-01",
+      "tags": ["life", "reading"],
+      "summary": "分享一下 2026 上半年读过的书和推荐 📚",
+      "content": "## 📚 2026 阅读清单\n\n### 💻 技术类\n\n- 《JavaScript 高级程序设计》—— 红宝书值得反复阅读\n- 《CSS 权威指南》—— 全面但略枯燥\n\n### 🎨 非技术类\n\n- 《百年孤独》—— 马尔克斯的魔幻现实主义巅峰\n- 《局外人》—— 加缪，存在主义的起点\n- 《你当像鸟飞往你的山》—— 教育改变命运的真实故事\n\n### 🌟 小结\n\n上半年读了 6 本书，目标是全年 15 本。下半年要继续努力 💪"
+    }
+  ]
+}
